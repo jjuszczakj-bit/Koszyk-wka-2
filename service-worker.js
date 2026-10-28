@@ -1,6 +1,6 @@
 // Pozwala dodać licznik do ekranu głównego i używać go całkowicie offline
 // (bez komputera i Wi-Fi na sali) po jednorazowej instalacji przez http(s).
-const CACHE = "licznik-punktow-v1";
+const CACHE = "licznik-punktow-v2";
 const ASSETS = ["./licznik-punktow.html", "./manifest.json", "./icon-192.png"];
 
 self.addEventListener("install", (e) => {
